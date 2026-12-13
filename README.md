@@ -11,17 +11,17 @@ I enjoy exploring datasets, cleaning and analysing data, building interactive da
 - Data Analysis: Microsoft Excel, Google Sheets
 - Database:SQL
 - Business Intelligence: Microsoft Power BI
-- **Data Preparation: Power Query
+- Data Preparation: Power Query
 - Presentation: Microsoft PowerPoint
 
 📊 Featured Projects
 
-1. E-commerce Sales Performance Analysis**
+1. E-commerce Sales Performance Analysis
 - Analysed sales, profit, products and customer segments.
 - Developed an interactive Power BI dashboard.
 - Identified business trends and performance insights.
 
-2. Healthcare Waiting List Performance Analysis**
+2. Healthcare Waiting List Performance Analysis
 - Analysed inpatient and outpatient waiting-list datasets.
 - Examined patient demographics, specialties and waiting-list trends.
 - Developed a Power BI dashboard with operational recommendations.
